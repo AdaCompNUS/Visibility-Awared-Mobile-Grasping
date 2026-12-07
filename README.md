@@ -61,7 +61,7 @@ bash scripts/download_resources.sh
 The downloader uses this Dropbox folder by default:
 
 ```text
-https://www.dropbox.com/scl/fo/9gxri23a1fn4lmudmhat0/AJ3HfBHsj3XLkFANqXZsbb8?rlkey=5co0nluo78otf3103w5g9vwx9&st=yflfjy6u&dl=1
+https://www.dropbox.com/scl/fo/yeveh1m76nym7wmlhbxoi/AB4reJ9F-whSZU11mxRGI38?rlkey=4hmjou7evrhlql4tk4npvlyrr&st=ifn7asma&dl=1
 ```
 
 To mirror the resources elsewhere, set `MOBILE_GRASPING_RESOURCE_URL` to a

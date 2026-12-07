@@ -15,7 +15,7 @@ RESOURCE_DIR="$REPO_ROOT/resources"
 
 mkdir -p "$RESOURCE_DIR"
 
-DOWNLOAD_URL="${MOBILE_GRASPING_RESOURCE_URL:-https://www.dropbox.com/scl/fo/9gxri23a1fn4lmudmhat0/AJ3HfBHsj3XLkFANqXZsbb8?rlkey=5co0nluo78otf3103w5g9vwx9&st=yflfjy6u&dl=1}"
+DOWNLOAD_URL="${MOBILE_GRASPING_RESOURCE_URL:-https://www.dropbox.com/scl/fo/yeveh1m76nym7wmlhbxoi/AB4reJ9F-whSZU11mxRGI38?rlkey=4hmjou7evrhlql4tk4npvlyrr&st=ifn7asma&dl=1}"
 
 # ── Files to download ───────────────────────────────────────────
 FILES=(
@@ -42,7 +42,7 @@ trap 'rm -rf "$tmp_dir"' EXIT
 archive="$tmp_dir/resources.zip"
 echo "Downloading precomputed resources archive..."
 curl -fL -o "$archive" "$DOWNLOAD_URL"
-unzip -q "$archive" -d "$tmp_dir/extracted"
+unzip -q "$archive" -x / -d "$tmp_dir/extracted"
 
 echo "Installing resources to $RESOURCE_DIR"
 for fname in "${missing[@]}"; do
